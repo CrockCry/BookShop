@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
+  <!-- Sombra/Preenchimento opcional removido para transparência total -->
+  <g fill="none" stroke="black" stroke-width="8" stroke-linecap="round" stroke-linejoin="round">
+    <!-- Camada Superior (Topo do Livro) -->
+    <path d="M50 20 L80 35 L50 50 L20 35 Z" />
+    
+    <!-- Camada do Meio (Zig-zag) -->
+    <path d="M20 40 L20 50 L50 65 L80 50 L80 40" />
+    
+    <!-- Camada Inferior (Base) -->
+    <path d="M20 63 L20 73 L50 88 L80 73 L80 63" />
+  </g>
+</svg>

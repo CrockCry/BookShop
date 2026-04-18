@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BookShop | Curadoria de Design & Arquitetura</title>
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+    <link rel="stylesheet" href="/src/style.css">
+</head>
+<body>
+    <div class="marquee">
+        <div class="marquee-content">
+            FRETE GRÁTIS EM PEDIDOS ACIMA DE R$ 300 • LANÇAMENTOS SEMANAIS • CURADORIA EXCLUSIVA • FRETE GRÁTIS EM PEDIDOS ACIMA DE R$ 300 • LANÇAMENTOS SEMANAIS • CURADORIA EXCLUSIVA •
+        </div>
+    </div>
+
+    <header>
+        <div class="logo">BOOKSHOP.</div>
+        <nav>
+            <ul>
+                <li><a href="/index.html">Home</a></li>
+                <li><a href="/colecoes.html">Coleções</a></li>
+                <li><a href="/sobre.html">Sobre</a></li>
+            </ul>
+        </nav>
+        <div class="header-right">
+            <button id="cart-trigger" class="cart-btn">CARRINHO (<span id="cart-count-header">0</span>)</button>
+        </div>
+    </header>
+
+    <!-- Cart Drawer -->
+    <div class="cart-overlay" id="cart-overlay"></div>
+    <div class="cart-drawer" id="cart-drawer">
+        <div class="cart-header">
+            <h3>Seu Carrinho (<span id="cart-count-drawer">0</span>)</h3>
+            <button id="close-cart" class="close-btn">&times;</button>
+        </div>
+        <div class="cart-items" id="cart-items-container">
+            <!-- Items do carrinho via JS -->
+        </div>
+        <div class="cart-footer">
+            <div class="cart-total">
+                <span>Subtotal</span>
+                <span id="cart-subtotal">R$ 0,00</span>
+            </div>
+            <button class="checkout-btn">Finalizar Compra</button>
+        </div>
+    </div>
+
+    <main>
+        <!-- Hero Tiles Section -->
+        <section class="hero-tiles">
+            <div class="hero-tile" style="background-image: url('/assets/hero-1.png');">
+                <div class="hero-overlay">
+                    <h2>Design Gráfico</h2>
+                    <a href="/colecoes.html" class="hero-cta">Explorar Coleção</a>
+                </div>
+            </div>
+            <div class="hero-tile" style="background-image: url('/assets/hero-2.png');">
+                <div class="hero-overlay">
+                    <h2>Arquitetura</h2>
+                    <a href="/colecoes.html" class="hero-cta">Ver Lançamentos</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Selected Essentials Grid -->
+        <section class="home-section">
+            <div class="section-header">
+                <h3>Essenciais Selecionados</h3>
+                <a href="/colecoes.html">Ver Todos</a>
+            </div>
+            <div class="product-grid mini-grid" id="featured-grid">
+                <!-- Preenchido via JS -->
+            </div>
+        </section>
+
+        <!-- Editorial Section -->
+        <section class="editorial-section">
+            <div class="editorial-content">
+                <p class="editorial-label">Nossa Curadoria</p>
+                <h1 class="editorial-text">
+                    Acreditamos que um livro é mais do que papel e tinta; é um objeto de design que transforma espaços e mentes. Nossa curadoria é focada na beleza plástica e na profundidade do conteúdo.
+                </h1>
+                <p class="editorial-author">— Fundadores da BookShop</p>
+            </div>
+        </section>
+
+        <!-- Another Grid -->
+        <section class="home-section">
+            <div class="section-header">
+                <h3>Recém Chegados</h3>
+            </div>
+            <div class="product-grid mini-grid" id="new-arrivals-grid">
+                <!-- Preenchido via JS -->
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 BOOKSHOP. TODOS OS DIREITOS RESERVADOS.</p>
+    </footer>
+
+    <script type="module" src="/src/main.js"></script>
+</body>
+</html>

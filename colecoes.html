@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BookShop | Design & Arquitetura</title>
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+    <link rel="stylesheet" href="/src/style.css">
+    <meta name="description" content="A melhor curadoria de livros de design, arquitetura e fotografia.">
+</head>
+
+<body>
+    <div class="marquee">
+        <div class="marquee-content">
+            FRETE GRÁTIS EM PEDIDOS ACIMA DE R$ 300 • LANÇAMENTOS SEMANAIS • CURADORIA EXCLUSIVA • FRETE GRÁTIS EM
+            PEDIDOS ACIMA DE R$ 300 • LANÇAMENTOS SEMANAIS • CURADORIA EXCLUSIVA •
+        </div>
+    </div>
+
+    <header>
+        <div class="logo">BOOKSHOP.</div>
+        <nav>
+            <ul>
+                <li><a href="/index.html">Home</a></li>
+                <li><a href="/colecoes.html">Coleções</a></li>
+                <li><a href="/sobre.html">Sobre</a></li>
+            </ul>
+        </nav>
+        <div class="header-right">
+            <button id="cart-trigger" class="cart-btn">CARRINHO (<span id="cart-count-header">0</span>)</button>
+        </div>
+    </header>
+
+    <!-- Cart Drawer -->
+    <div class="cart-overlay" id="cart-overlay"></div>
+    <div class="cart-drawer" id="cart-drawer">
+        <div class="cart-header">
+            <h3>Seu Carrinho (<span id="cart-count-drawer">0</span>)</h3>
+            <button id="close-cart" class="close-btn">&times;</button>
+        </div>
+        <div class="cart-items" id="cart-items-container">
+            <!-- Items do carrinho via JS -->
+        </div>
+        <div class="cart-footer">
+            <div class="cart-total">
+                <span>Subtotal</span>
+                <span id="cart-subtotal">R$ 0,00</span>
+            </div>
+            <button class="checkout-btn">Finalizar Compra</button>
+        </div>
+    </div>
+
+    <div class="filter-bar">
+        <div class="filter-group" id="category-filters">
+            <button class="filter-btn active" data-category="all">Todos</button>
+            <button class="filter-btn" data-category="Design Gráfico">Design Gráfico</button>
+            <button class="filter-btn" data-category="Arquitetura">Arquitetura</button>
+            <button class="filter-btn" data-category="Fotografia">Fotografia</button>
+            <button class="filter-btn" data-category="Arte Urbana">Arte Urbana</button>
+        </div>
+        <div class="filter-sort">
+            <select id="sort-select" class="filter-btn">
+                <option value="default">Ordenar por</option>
+                <option value="price-asc">Menor Preço</option>
+                <option value="price-desc">Maior Preço</option>
+            </select>
+        </div>
+    </div>
+
+    <main>
+        <div class="product-grid" id="book-grid">
+            <!-- Livros serão inseridos via JS -->
+        </div>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 BOOKSHOP. TODOS OS DIREITOS RESERVADOS.</p>
+    </footer>
+
+    <script type="module" src="/src/main.js"></script>
+</body>
+
+</html>

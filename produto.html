@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Produto | BookShop</title>
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+    <link rel="stylesheet" href="/src/style.css">
+</head>
+<body class="product-page">
+    <div class="marquee">
+        <div class="marquee-content">
+            FRETE GRÁTIS EM PEDIDOS ACIMA DE R$ 300 • LANÇAMENTOS SEMANAIS • CURADORIA EXCLUSIVA • FRETE GRÁTIS EM PEDIDOS ACIMA DE R$ 300 • LANÇAMENTOS SEMANAIS • CURADORIA EXCLUSIVA •
+        </div>
+    </div>
+
+    <header>
+        <div class="logo">BOOKSHOP.</div>
+        <nav>
+            <ul>
+                <li><a href="/index.html">Home</a></li>
+                <li><a href="/colecoes.html">Coleções</a></li>
+                <li><a href="/sobre.html">Sobre</a></li>
+            </ul>
+        </nav>
+        <div class="header-right">
+            <button id="cart-trigger" class="cart-btn">CARRINHO (<span id="cart-count-header">0</span>)</button>
+        </div>
+    </header>
+
+    <main class="product-detail-layout">
+        <!-- Esquerda: Galeria de Imagens -->
+        <div class="product-gallery">
+            <div class="gallery-item">
+                <img id="main-product-image" src="" alt="">
+            </div>
+            <div class="gallery-item">
+                <img id="interior-product-image" src="" alt="">
+            </div>
+        </div>
+
+        <!-- Direita: Info Fixa -->
+        <div class="product-sidebar">
+            <div class="sticky-container">
+                <p class="product-category" id="p-category"></p>
+                <h1 class="p-title" id="p-title"></h1>
+                <p class="p-price" id="p-price"></p>
+                
+                <div class="p-description">
+                    <p id="p-desc"></p>
+                </div>
+
+                <div class="p-actions">
+                    <button class="add-to-cart-big" id="add-btn">Adicionar ao Carrinho</button>
+                </div>
+
+                <div class="p-specs">
+                    <div class="spec-header">Especificações</div>
+                    <ul id="p-specs-list">
+                        <!-- Preenchido via JS -->
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Cart Drawer -->
+    <div class="cart-overlay" id="cart-overlay"></div>
+    <div class="cart-drawer" id="cart-drawer">
+        <div class="cart-header">
+            <h3>Seu Carrinho (<span id="cart-count-drawer">0</span>)</h3>
+            <button id="close-cart" class="close-btn">&times;</button>
+        </div>
+        <div class="cart-items" id="cart-items-container">
+            <!-- Items do carrinho via JS -->
+        </div>
+        <div class="cart-footer">
+            <div class="cart-total">
+                <span>Subtotal</span>
+                <span id="cart-subtotal">R$ 0,00</span>
+            </div>
+            <button class="checkout-btn">Finalizar Compra</button>
+        </div>
+    </div>
+
+    <footer>
+        <p>&copy; 2026 BOOKSHOP. TODOS OS DIREITOS RESERVADOS.</p>
+    </footer>
+
+    <script type="module" src="/src/main.js"></script>
+</body>
+</html>

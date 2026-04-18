@@ -1,0 +1,98 @@
+[
+  {
+    "id": 1,
+    "title": "Minimalismo em Foco",
+    "category": "Design Gráfico",
+    "price": "R$ 180,00",
+    "image": "/assets/covers/cover-1.png",
+    "interior": "/assets/covers/spread-1.png",
+    "featured": true,
+    "description": "Uma exploração profunda sobre os princípios do design minimalista. Este livro explora como a simplicidade pode ser a forma máxima de sofisticação no mundo moderno do design gráfico.",
+    "specs": {
+      "Páginas": "240",
+      "Formato": "21 x 28 cm",
+      "Editora": "Livraria Design",
+      "Idioma": "Português"
+    }
+  },
+  {
+    "id": 2,
+    "title": "Linhas Urbanas",
+    "category": "Arquitetura",
+    "price": "R$ 220,00",
+    "image": "/assets/covers/cover-2.png",
+    "interior": "/assets/covers/spread-2.png",
+    "featured": false,
+    "description": "Um olhar contemporâneo sobre as estruturas que definem nossas cidades. Linhas Urbanas compila os projetos arquitetônicos mais impactantes da última década.",
+    "specs": {
+      "Páginas": "312",
+      "Formato": "24 x 30 cm",
+      "Editora": "Urban Arch",
+      "Idioma": "Português"
+    }
+  },
+  {
+    "id": 3,
+    "title": "O Olhar Silencioso",
+    "category": "Fotografia",
+    "price": "R$ 195,00",
+    "image": "/assets/covers/cover-3.png",
+    "interior": "/assets/covers/spread-3.png",
+    "featured": true,
+    "description": "A fotografia monocromática levada ao seu limite emocional. Uma coletânea de paisagens e retratos que capturam a essência do silêncio no caos moderno.",
+    "specs": {
+      "Páginas": "180",
+      "Formato": "28 x 28 cm",
+      "Editora": "Luz & Sombra",
+      "Idioma": "Português"
+    }
+  },
+  {
+    "id": 4,
+    "title": "Muros que Falam",
+    "category": "Arte Urbana",
+    "price": "R$ 150,00",
+    "image": "/assets/covers/cover-4.png",
+    "interior": "/assets/covers/spread-4.png",
+    "featured": false,
+    "description": "A arte de rua como ferramenta de transformação social. Muros que Falam mergulha no processo criativo dos grafiteiros mais influentes da cena urbana atual.",
+    "specs": {
+      "Páginas": "200",
+      "Formato": "18 x 24 cm",
+      "Editora": "Cena Rua",
+      "Idioma": "Português"
+    }
+  },
+  {
+    "id": 5,
+    "title": "Geometria do Caos",
+    "category": "Design Gráfico",
+    "price": "R$ 170,00",
+    "image": "/assets/covers/cover-5.png",
+    "interior": "/assets/covers/spread-5.png",
+    "featured": false,
+    "description": "Como organizar o aleatório? Este livro estuda as estruturas geométricas escondidas por trás dos designs mais complexos e experimentais da atualidade.",
+    "specs": {
+      "Páginas": "260",
+      "Formato": "21 x 21 cm",
+      "Editora": "Vanguarda",
+      "Idioma": "Português"
+    }
+  },
+  {
+    "id": 6,
+    "title": "Estruturas de Luz",
+    "category": "Arquitetura",
+    "price": "R$ 240,00",
+    "image": "/assets/covers/cover-6.png",
+    "interior": "/assets/covers/spread-6.png",
+    "featured": true,
+    "description": "A luz como material de construção. Uma análise técnica e estética sobre como a iluminação natural e artificial moldam a percepção do espaço arquitetônico.",
+    "specs": {
+      "Páginas": "290",
+      "Formato": "24 x 32 cm",
+      "Editora": "Lumos Press",
+      "Idioma": "Português"
+    }
+  }
+]

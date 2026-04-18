@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sobre Nós | BookShop</title>
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+    <link rel="stylesheet" href="/src/style.css">
+</head>
+<body>
+    <div class="marquee">
+        <div class="marquee-content">
+            FRETE GRÁTIS EM PEDIDOS ACIMA DE R$ 300 • LANÇAMENTOS SEMANAIS • CURADORIA EXCLUSIVA • FRETE GRÁTIS EM PEDIDOS ACIMA DE R$ 300 • LANÇAMENTOS SEMANAIS • CURADORIA EXCLUSIVA •
+        </div>
+    </div>
+
+    <header>
+        <div class="logo">BOOKSHOP.</div>
+        <nav>
+            <ul>
+                <li><a href="/index.html">Home</a></li>
+                <li><a href="/colecoes.html">Coleções</a></li>
+                <li><a href="/sobre.html">Sobre</a></li>
+            </ul>
+        </nav>
+        <div class="header-right">
+            <button id="cart-trigger" class="cart-btn">CARRINHO (<span id="cart-count-header">0</span>)</button>
+        </div>
+    </header>
+
+    <!-- Cart Drawer -->
+    <div class="cart-overlay" id="cart-overlay"></div>
+    <div class="cart-drawer" id="cart-drawer">
+        <div class="cart-header">
+            <h3>Seu Carrinho (<span id="cart-count-drawer">0</span>)</h3>
+            <button id="close-cart" class="close-btn">&times;</button>
+        </div>
+        <div class="cart-items" id="cart-items-container">
+            <!-- Items do carrinho via JS -->
+        </div>
+        <div class="cart-footer">
+            <div class="cart-total">
+                <span>Subtotal</span>
+                <span id="cart-subtotal">R$ 0,00</span>
+            </div>
+            <button class="checkout-btn">Finalizar Compra</button>
+        </div>
+    </div>
+
+    <main>
+        <!-- About Hero -->
+        <section class="about-hero">
+            <img src="/assets/about-hero.png" alt="Nosso Estúdio" class="about-hero-img">
+        </section>
+
+        <!-- About Content -->
+        <section class="about-content-section">
+            <div class="about-container">
+                <p class="about-label">Nossa Jornada</p>
+                <h1 class="about-title">A Curadoria como Forma de Arte.</h1>
+                
+                <div class="about-text-grid">
+                    <div class="about-col">
+                        <p>
+                            A BookShop nasceu em 2026 com um propósito claro: elevar o livro ao status de objeto de design. Em um mundo cada vez mais digital, acreditamos que a experiência tátil, o cheiro do papel e a plástica de uma capa bem projetada são insubstituíveis.
+                        </p>
+                        <p>
+                            Nossa história começou como um pequeno coletivo de entusiastas de design gráfico e arquitetura que sentiam falta de uma curadoria que falasse a língua do profissional criativo no Brasil.
+                        </p>
+                    </div>
+                    <div class="about-col">
+                        <p>
+                            Hoje, a BookShop é referência em publicações independentes e edições de luxo. Cada título em nossa estante passa por um rigoroso processo de seleção, onde avaliamos não apenas o conteúdo, mas a harmonia visual e a qualidade de impressão.
+                        </p>
+                        <p>
+                            Não vendemos apenas livros; entregamos inspiração para o seu próximo projeto, o detalhe que faltava na sua estante e o conhecimento que molda novas perspectivas.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Values Section -->
+        <section class="values-section">
+            <div class="value-item">
+                <span class="value-num">01</span>
+                <h4>Curadoria Rigorosa</h4>
+                <p>Apenas o que há de melhor no mundo do design e das artes visuais.</p>
+            </div>
+            <div class="value-item">
+                <span class="value-num">02</span>
+                <h4>Atendimento Pessoal</h4>
+                <p>Nossa equipe conhece cada obra e está pronta para te guiar.</p>
+            </div>
+            <div class="value-item">
+                <span class="value-num">03</span>
+                <h4>Estética Editorial</h4>
+                <p>Nossa plataforma é pensada para ser tão bela quanto os livros que vendemos.</p>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 BOOKSHOP. TODOS OS DIREITOS RESERVADOS.</p>
+    </footer>
+
+    <script type="module" src="/src/main.js"></script>
+</body>
+</html>
